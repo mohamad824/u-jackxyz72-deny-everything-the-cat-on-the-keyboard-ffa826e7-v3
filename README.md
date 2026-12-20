@@ -4,4 +4,16 @@
 
 # It Wasn't Me
 
-A cat caught on the keyboard, denying everything.
+A picture entry: an orange cat sprawled across a keyboard, denying
+everything. The artwork (`artwork.png`, 1024×1024) sits beside the
+script; `main.py` checks it is a real PNG under 1 MiB, copies it to
+`/output/entry.png`, and verifies the copy matches the original with a
+SHA-256 digest before declaring success.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+Exits cleanly once `/output/entry.png` is in place and verified.
